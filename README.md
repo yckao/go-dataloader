@@ -1,3 +1,5 @@
+
+
 # go-dataloader
 
 A clean, safe, user-friendly implementation of [GraphQL's Dataloader](https://github.com/graphql/dataloader), written with generics in go.
@@ -8,7 +10,7 @@ A clean, safe, user-friendly implementation of [GraphQL's Dataloader](https://gi
 - nearly same interface with original nodejs version dataloader
 - promise like thunk design, simply call `val, err := loader.Load(ctx, id).Get(ctx)`
 - customizable cache, easily wrap lru.
-- customizable scheduler, can manual dispatch, or use time window (default)
+- customizable scheduler, can manual dispatch, or use time window (default 16ms)
 
 ## Requirement
 
